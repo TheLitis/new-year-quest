@@ -1,0 +1,18 @@
+{
+  "day": 5,
+  "title": "Праздничный набор",
+  "type": "memory",
+  "intro": "Пора собрать детали праздника.",
+  "prompt": "Собери пары праздничных символов.",
+  "pairs": [
+    "cookies",
+    "garland",
+    "giftwrap",
+    "calendar",
+    "crackers"
+  ],
+  "reward": {
+    "title": "Сахарный след",
+    "message": "Праздничный набор собран."
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "day": 17,
+  "title": "Пряничный вечер",
+  "type": "memory",
+  "intro": "Время сладких пар.",
+  "prompt": "Собери пары теплых ассоциаций.",
+  "pairs": [
+    "train",
+    "gingerbread",
+    "mistletoe",
+    "ribbon"
+  ],
+  "reward": {
+    "title": "Пряничное настроение",
+    "message": "Карточки совпали."
+  }
+}

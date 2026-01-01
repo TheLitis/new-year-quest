@@ -1,0 +1,52 @@
+import day01 from "@/quests/day-01.json";
+import day02 from "@/quests/day-02.json";
+import day03 from "@/quests/day-03.json";
+import day04 from "@/quests/day-04.json";
+import day05 from "@/quests/day-05.json";
+import day06 from "@/quests/day-06.json";
+import day07 from "@/quests/day-07.json";
+import day08 from "@/quests/day-08.json";
+import day09 from "@/quests/day-09.json";
+import day10 from "@/quests/day-10.json";
+import day11 from "@/quests/day-11.json";
+import day12 from "@/quests/day-12.json";
+import day13 from "@/quests/day-13.json";
+import day14 from "@/quests/day-14.json";
+import day15 from "@/quests/day-15.json";
+import day16 from "@/quests/day-16.json";
+import day17 from "@/quests/day-17.json";
+import day18 from "@/quests/day-18.json";
+import day19 from "@/quests/day-19.json";
+import day20 from "@/quests/day-20.json";
+import day21 from "@/quests/day-21.json";
+import day22 from "@/quests/day-22.json";
+import day23 from "@/quests/day-23.json";
+import day24 from "@/quests/day-24.json";
+import { QuestConfig } from "@/utils/questTypes";
+
+export const quests: Record<string, QuestConfig> = {
+  "01": day01 as QuestConfig,
+  "02": day02 as QuestConfig,
+  "03": day03 as QuestConfig,
+  "04": day04 as QuestConfig,
+  "05": day05 as QuestConfig,
+  "06": day06 as QuestConfig,
+  "07": day07 as QuestConfig,
+  "08": day08 as QuestConfig,
+  "09": day09 as QuestConfig,
+  "10": day10 as QuestConfig,
+  "11": day11 as QuestConfig,
+  "12": day12 as QuestConfig,
+  "13": day13 as QuestConfig,
+  "14": day14 as QuestConfig,
+  "15": day15 as QuestConfig,
+  "16": day16 as QuestConfig,
+  "17": day17 as QuestConfig,
+  "18": day18 as QuestConfig,
+  "19": day19 as QuestConfig,
+  "20": day20 as QuestConfig,
+  "21": day21 as QuestConfig,
+  "22": day22 as QuestConfig,
+  "23": day23 as QuestConfig,
+  "24": day24 as QuestConfig,
+};

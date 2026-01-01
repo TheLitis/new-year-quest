@@ -1,0 +1,19 @@
+{
+  "day": 2,
+  "title": "Зимние вещи",
+  "type": "memory",
+  "intro": "Собери пары и согрей память.",
+  "prompt": "Найди пары зимних предметов.",
+  "pairs": [
+    "mittens",
+    "scarf",
+    "cocoa",
+    "lantern",
+    "sleigh",
+    "bells"
+  ],
+  "reward": {
+    "title": "Теплый шарф",
+    "message": "Память включена. День открыт."
+  }
+}
